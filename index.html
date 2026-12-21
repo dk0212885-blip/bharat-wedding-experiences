@@ -5,111 +5,260 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bharat Wedding Experiences | Discover Indian Traditions</title>
-<meta name="description" content="Experience the beauty of traditional Bihari weddings, rituals, culture and celebrations with Bharat Wedding Experiences.">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
+<meta name="description" content="Experience authentic Bihari weddings, Indian rituals, cultural journeys and traditional celebrations with Bharat Wedding Experiences.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Poppins,sans-serif;color:#33251e;background:#fffdf8}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fffdf8}
-.logo{font-family:'Playfair Display',serif;font-size:23px;color:#792c32;font-weight:bold}
-.logo span{display:block;font:10px Poppins;letter-spacing:3px;color:#9b7945}
-nav a{color:#42352d;text-decoration:none;margin-left:23px;font-size:12px}
-nav a:hover{color:#a47b3d}
-.hero{min-height:590px;background:linear-gradient(90deg,rgba(29,17,15,.82),rgba(29,17,15,.16)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:70px 10%;color:white}
-.hero-content{max-width:650px}
-.tag{letter-spacing:4px;font-size:11px;color:#e9c989}
-h1{font:600 clamp(42px,6vw,72px) 'Playfair Display',serif;line-height:1.12;margin:20px 0}
-.hero p{font-size:15px;line-height:1.9;color:#eee;max-width:520px}
-.btn{display:inline-block;margin-top:28px;padding:15px 27px;background:#b18a4d;color:white;text-decoration:none;font-size:12px;letter-spacing:1px}
-.section{padding:85px 8%;text-align:center}
-.small{color:#a17b42;letter-spacing:3px;font-size:11px}
-h2{font:600 39px 'Playfair Display',serif;margin:15px 0 18px}
-.intro{max-width:680px;margin:auto;color:#766b61;font-size:14px;line-height:1.9}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px;text-align:left}
-.card{background:white;box-shadow:0 5px 25px #0000000b}
-.card img{width:100%;height:230px;object-fit:cover}
-.card h3{font:600 22px 'Playfair Display',serif;padding:18px 18px 5px}
-.card p{font-size:12px;color:#82766b;padding:5px 18px 23px;line-height:1.8}
-.banner{background:#722d32;color:white;padding:70px 10%;text-align:center}
-.banner p{font-size:13px;line-height:2;color:#f0ded8;max-width:650px;margin:auto}
-footer{background:#251c19;color:#eee;padding:40px 8%;text-align:center;font-size:12px;line-height:2}
-footer strong{font:24px 'Playfair Display',serif}
-@media(max-width:750px){
-header{height:auto;padding:20px 5%;display:block;text-align:center}
-nav{margin-top:17px}nav a{margin:5px 8px;display:inline-block}
-.hero{min-height:540px;padding:55px 7%}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;color:#30251f;background:#fffdf8}
+:root{--gold:#bd9654;--dark:#281a18;--cream:#fffaf1}
+header{height:85px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fffdf8;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0000000c}
+.logo{font:700 23px 'Playfair Display';color:#792c32}
+.logo span{display:block;font:10px Poppins;letter-spacing:3px;color:#9b7945;margin-top:5px}
+nav{display:flex;gap:25px}
+nav a{color:#40352d;text-decoration:none;font-size:12px}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(28,16,13,.9),rgba(28,16,13,.25)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=90') center/cover;display:flex;align-items:center;padding:70px 10%;color:white}
+.hero-content{max-width:680px}
+.eyebrow{font-size:11px;letter-spacing:4px;color:#e7c47e;text-transform:uppercase}
+h1{font:600 clamp(43px,6vw,76px)/1.12 'Playfair Display';margin:24px 0}
+.hero p{font-size:15px;line-height:2;max-width:570px;color:#f5e9dc}
+.btn{display:inline-block;margin-top:28px;padding:15px 28px;background:var(--gold);color:white;text-decoration:none;font-size:12px;letter-spacing:1px;border:0;cursor:pointer}
+.btn:hover{background:#98713b}
+section{padding:90px 8%}
+.section-head{text-align:center;max-width:750px;margin:0 auto 45px}
+.section-head small{color:#a17a42;letter-spacing:3px;font-size:11px}
+.section-head h2{font:600 clamp(30px,4vw,44px) 'Playfair Display';margin:14px 0;color:#382522}
+.section-head p{font-size:13px;line-height:2;color:#777}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.intro img{width:100%;height:440px;object-fit:cover}
+.intro h2{font:600 42px 'Playfair Display';margin:15px 0}
+.intro p{font-size:13px;line-height:2.1;color:#777}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;box-shadow:0 8px 30px #3b25100d}
+.card img{width:100%;height:245px;object-fit:cover}
+.card-content{padding:24px}
+.card h3{font:600 23px 'Playfair Display';margin-bottom:12px;color:#4b2927}
+.card p{font-size:12px;line-height:1.9;color:#777}
+.rituals{background:#f8f2e8}
+.ritual-list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ritual{padding:26px 17px;background:#fffdf8;text-align:center;border:1px solid #eee3d2}
+.ritual h3{font:600 20px 'Playfair Display';margin:12px 0;color:#7a3835}
+.ritual p{font-size:11px;line-height:1.8;color:#777}
+.packages{background:#30201e;color:white}
+.packages .section-head h2{color:white}
+.packages .section-head p{color:#d2c4b8}
+.package{padding:30px;background:#3b2925;border:1px solid #695047}
+.package h3{font:600 25px 'Playfair Display';color:#e6c48c}
+.package ul{padding-left:18px;margin-top:18px}
+.package li{font-size:12px;line-height:2.3;color:#eee}
+.package .btn{margin-top:22px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:260px;object-fit:cover}
+.banner{background:linear-gradient(#281a18cc,#281a18cc),url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center;color:white;padding:100px 10%}
+.banner h2{font:600 43px 'Playfair Display';margin:15px}
+.banner p{font-size:13px;line-height:2}
+.contact{background:#f8f2e8}
+.contact-box{max-width:750px;margin:auto;text-align:center;background:white;padding:45px 25px}
+.contact-box p{font-size:13px;color:#777;line-height:2}
+footer{background:#211614;color:#ddd;padding:45px 8%;text-align:center}
+footer h3{font:600 27px 'Playfair Display';color:#e7c47e}
+footer p{font-size:11px;line-height:2;margin-top:12px;color:#c9bdb5}
+@media(max-width:800px){
+header{padding:0 5%}.logo{font-size:18px}
+nav{display:none;position:absolute;top:85px;left:0;width:100%;background:white;padding:25px;flex-direction:column}
+nav.open{display:flex}.menu{display:block}
+.intro{grid-template-columns:1fr;gap:25px}
 .cards{grid-template-columns:1fr}
-h2{font-size:32px}
+.ritual-list{grid-template-columns:repeat(2,1fr)}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.hero{min-height:570px;padding:55px 7%}
+section{padding:65px 6%}
 }
+@media(max-width:450px){.ritual-list,.gallery{grid-template-columns:1fr}.gallery img{height:230px}}
 </style>
 </head>
-
 <body>
+
 <header>
-  <div class="logo">Bharat Wedding Experiences
-    <span>TRADITIONS • CULTURE • CELEBRATIONS</span>
-  </div>
-  <nav>
-    <a href="#home">HOME</a>
-    <a href="#experiences">EXPERIENCES</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+<div class="logo">Bharat Wedding Experiences
+<span>TRADITIONS • CULTURE • CELEBRATIONS</span></div>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#home">HOME</a>
+<a href="#experiences">EXPERIENCES</a>
+<a href="#rituals">RITUALS</a>
+<a href="#packages">PACKAGES</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
 </header>
 
+<main>
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="tag">A JOURNEY INTO INDIAN TRADITIONS</div>
-    <h1>Experience the Traditions. Celebrate the Culture.</h1>
-    <p>Discover the magic of traditional Bihari weddings. Experience beautiful rituals, vibrant celebrations, authentic cuisine and the warmth of Indian culture.</p>
-    <a class="btn" href="#experiences">EXPLORE EXPERIENCES →</a>
-  </div>
+<div class="hero-content">
+<div class="eyebrow">A Journey Into Indian Traditions</div>
+<h1>Experience the Traditions. Celebrate the Culture.</h1>
+<p>Discover the magic of traditional Bihari weddings. Experience beautiful rituals, vibrant celebrations, authentic cuisine and the warmth of Indian culture.</p>
+<a href="#experiences" class="btn">EXPLORE EXPERIENCES →</a>
+</div>
 </section>
 
-<section class="section" id="experiences">
-  <div class="small">OUR EXPERIENCES</div>
-  <h2>Celebrate Every Tradition</h2>
-  <p class="intro">From the first wedding ritual to the grand celebration, discover the timeless traditions that make Indian weddings unforgettable.</p>
-
-  <div class="cards">
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Traditional wedding">
-      <h3>Wedding Ceremonies</h3>
-      <p>Explore Haldi, Mehndi, Tilak, Matkor, Mandap Puja, Baraat and Vivah celebrations.</p>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" alt="Wedding celebration">
-      <h3>Family Celebrations</h3>
-      <p>Experience traditional family gatherings, music, rituals and the joy of Indian celebrations.</p>
-    </div>
-    <div class="card">
-      <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=700&q=80" alt="Indian cultural experience">
-      <h3>Bihar Cultural Tours</h3>
-      <p>Discover local food, heritage, village life, traditional arts and the culture of Bihar.</p>
-    </div>
-  </div>
+<section class="intro" id="about">
+<img src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=1000&q=85" alt="Traditional Indian wedding celebration">
+<div>
+<div class="eyebrow">WELCOME TO BHARAT</div>
+<h2>More Than a Wedding. A Cultural Journey.</h2>
+<p>India is a land of extraordinary traditions, colourful celebrations and timeless rituals. At Bharat Wedding Experiences, we invite travellers from across the world to discover the beauty of Indian culture through authentic wedding celebrations and thoughtfully organised cultural experiences.</p>
+<p>Beginning in Bihar, our vision is to bring India's rich wedding heritage closer to the world, with experiences designed around culture, hospitality and unforgettable memories.</p>
+<a href="#contact" class="btn">DISCOVER OUR STORY →</a>
+</div>
 </section>
 
-<section class="banner" id="about">
-  <div class="small">BHARAT WEDDING EXPERIENCES</div>
-  <h2>More Than a Celebration</h2>
-  <p>We bring people closer to India's rich cultural heritage through thoughtfully organised wedding and traditional experiences. Our goal is to create meaningful memories while respecting local customs, families and traditions.</p>
+<section id="experiences">
+<div class="section-head">
+<small>WHAT WE OFFER</small>
+<h2>Discover Our Experiences</h2>
+<p>Whether you wish to witness an authentic Indian wedding or organise a complete traditional celebration, we create meaningful experiences for you.</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Indian wedding">
+<div class="card-content">
+<h3>Authentic Wedding Experiences</h3>
+<p>Become part of the atmosphere of a traditional Indian wedding. Witness ceremonies, music, family celebrations, traditional attire and authentic hospitality, subject to the family's consent.</p>
+<a class="btn" href="#contact">ENQUIRE NOW →</a>
+</div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=85" alt="Wedding decorations">
+<div class="card-content">
+<h3>Complete Wedding Organisation</h3>
+<p>We organise traditional weddings with thoughtful planning, venue coordination, ceremonies, decoration, hospitality, catering and guest arrangements.</p>
+<a class="btn" href="#contact">PLAN YOUR WEDDING →</a>
+</div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Indian cultural gathering">
+<div class="card-content">
+<h3>Indian Cultural Experiences</h3>
+<p>Explore traditional customs, village culture, local cuisine, music, heritage and the beautiful traditions of Bihar.</p>
+<a class="btn" href="#contact">EXPLORE CULTURE →</a>
+</div></div>
+</div>
 </section>
 
-<section class="section" id="contact">
-  <div class="small">START YOUR JOURNEY</div>
-  <h2>Your Cultural Experience Awaits</h2>
-  <p class="intro">Interested in experiencing a traditional Bihari wedding? Get in touch with our team to discuss your travel dates and experience packages.</p>
-  <a class="btn" href="mailto:info@bharatweddingexperiences.com">SEND AN ENQUIRY →</a>
+<section class="rituals" id="rituals">
+<div class="section-head">
+<small>THE BEAUTY OF TRADITION</small>
+<h2>Explore Traditional Rituals</h2>
+<p>Every ceremony tells a story. Discover the rituals that make Indian weddings so special. Ceremonies vary by family and community.</p>
+</div>
+<div class="ritual-list">
+<div class="ritual"><h3>Tilak</h3><p>A traditional ceremony marking the formal welcome and blessings between families.</p></div>
+<div class="ritual"><h3>Haldi</h3><p>A joyful pre-wedding ritual involving turmeric, blessings and celebration.</p></div>
+<div class="ritual"><h3>Mehndi</h3><p>An artistic celebration of beautiful henna designs, music and togetherness.</p></div>
+<div class="ritual"><h3>Matkor</h3><p>A traditional Bihari wedding ritual connected with ceremonial earth gathering.</p></div>
+<div class="ritual"><h3>Mandap Puja</h3><p>Traditional prayers and blessings before the wedding ceremony.</p></div>
+<div class="ritual"><h3>Baraat</h3><p>A lively wedding procession filled with music, dance and celebration.</p></div>
+<div class="ritual"><h3>Vivah</h3><p>The sacred wedding ceremony celebrating the union of two people.</p></div>
+<div class="ritual"><h3>Bidai</h3><p>An emotional farewell ceremony marking a new chapter in married life.</p></div>
+<div class="ritual"><h3>Mundan</h3><p>A traditional childhood ceremony involving the first haircut, observed by many families.</p></div>
+<div class="ritual"><h3>Traditional Music</h3><p>Experience regional folk songs, performances and cultural entertainment.</p></div>
+<div class="ritual"><h3>Traditional Cuisine</h3><p>Taste authentic Bihari dishes and regional festive delicacies.</p></div>
+<div class="ritual"><h3>Family Celebrations</h3><p>Discover the warmth of Indian hospitality and family traditions.</p></div>
+</div>
 </section>
+
+<section class="packages" id="packages">
+<div class="section-head">
+<small>YOUR JOURNEY STARTS HERE</small>
+<h2>Experience Packages</h2>
+<p>Flexible experiences designed around your interests, travel dates and cultural preferences.</p>
+</div>
+<div class="cards">
+<div class="package">
+<h3>3 Day Experience</h3>
+<p>A short introduction to Indian wedding culture.</p>
+<ul>
+<li>Welcome and cultural introduction</li>
+<li>Selected traditional ceremonies</li>
+<li>Local cuisine experience</li>
+<li>Guided cultural activities</li>
+</ul>
+<a href="#contact" class="btn">GET DETAILS →</a>
+</div>
+<div class="package">
+<h3>5–6 Day Experience</h3>
+<p>A deeper journey into the traditions of Bihar.</p>
+<ul>
+<li>Welcome and traditional hospitality</li>
+<li>Haldi and Mehndi experiences</li>
+<li>Matkor and Mandap Puja</li>
+<li>Baraat and Vivah celebrations</li>
+<li>Traditional food and cultural tours</li>
+</ul>
+<a href="#contact" class="btn">GET DETAILS →</a>
+</div>
+<div class="package">
+<h3>Custom Experience</h3>
+<p>A personalised journey created around your interests.</p>
+<ul>
+<li>Custom itinerary and duration</li>
+<li>Selected wedding ceremonies</li>
+<li>Accommodation coordination</li>
+<li>Travel and local assistance</li>
+<li>Special cultural arrangements</li>
+</ul>
+<a href="#contact" class="btn">GET DETAILS →</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class="section-head">
+<small>MEMORIES THAT LAST FOREVER</small>
+<h2>A Glimpse of Indian Celebrations</h2>
+<p>Colours, traditions, emotions and unforgettable moments.</p>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85" alt="Indian wedding ceremony">
+<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=85" alt="Wedding decoration">
+<img src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=700&q=85" alt="Wedding celebration">
+<img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=700&q=85" alt="Indian wedding event">
+<img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=85" alt="Wedding couple">
+<img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=700&q=85" alt="Wedding venue">
+</div>
+</section>
+
+<section class="banner">
+<div class="eyebrow">YOUR JOURNEY INTO INDIA BEGINS HERE</div>
+<h2>Come as a Traveller.<br>Leave with Memories.</h2>
+<p>Experience the traditions, celebrations and hospitality that make India unforgettable.</p>
+<a href="#contact" class="btn">START YOUR JOURNEY →</a>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-head">
+<small>LET'S CONNECT</small>
+<h2>Plan Your Cultural Journey</h2>
+<p>Tell us about your interests, preferred dates and the experiences you wish to discover. Our team will help you plan your journey.</p>
+</div>
+<div class="contact-box">
+<h2 style="font-family:'Playfair Display';margin-bottom:15px">Start Your Enquiry</h2>
+<p>For wedding experiences, complete wedding organisation and cultural tours, please contact our team.</p>
+<a class="btn" href="mailto:">SEND AN EMAIL ENQUIRY →</a>
+<p style="margin-top:20px">Bihar, India | Serving guests from across the world</p>
+</div>
+</section>
+</main>
 
 <footer>
-  <strong>Bharat Wedding Experiences</strong>
-  <p>Experience the Traditions. Celebrate the Culture.</p>
-  <p>© 2026 Bharat Wedding Experiences Private Limited. All Rights Reserved.</p>
-  <p>Bihar, India</p>
+<h3>Bharat Wedding Experiences</h3>
+<p>TRADITIONS • CULTURE • CELEBRATIONS</p>
+<p>Experience the Traditions. Celebrate the Culture.</p>
+<p>© 2026 Bharat Wedding Experiences Private Limited. All Rights Reserved.</p>
+<p>Bihar, India</p>
 </footer>
+
 </body>
 </html>
