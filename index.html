@@ -49,11 +49,17 @@ section{padding:90px 8%}
 .packages{background:#30201e;color:white}
 .packages .section-head h2{color:white}
 .packages .section-head p{color:#d2c4b8}
-.package{padding:30px;background:#3b2925;border:1px solid #695047}
+.package{padding:32px;background:#3b2925;border:1px solid #695047;position:relative}
+.package.featured{border:1px solid #d6ad69}
 .package h3{font:600 25px 'Playfair Display';color:#e6c48c}
+.package .price{font:600 29px 'Playfair Display';color:#e6c48c;margin:20px 0 5px}
+.package .usd{font-size:20px;color:white}
+.package .per{font-size:11px;color:#c9bdb5}
 .package ul{padding-left:18px;margin-top:18px}
 .package li{font-size:12px;line-height:2.3;color:#eee}
 .package .btn{margin-top:22px}
+.package .popular{font-size:10px;letter-spacing:2px;color:#e6c48c;margin-bottom:15px}
+.package .price-note{font-size:10px;color:#c9bdb5;line-height:1.8;margin-top:12px}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .gallery img{width:100%;height:260px;object-fit:cover}
 .banner{background:linear-gradient(#281a18cc,#281a18cc),url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center;color:white;padding:100px 10%}
@@ -262,3 +268,70 @@ section{padding:65px 6%}
 
 </body>
 </html>
+<section class="packages" id="packages">
+<div class="section-head">
+<small>YOUR JOURNEY STARTS HERE</small>
+<h2>Choose Your Experience</h2>
+<p>Discover India's beautiful traditions through carefully curated wedding and cultural experiences. Transparent starting prices for Indian and international guests.</p>
+</div>
+
+<div class="cards">
+
+<div class="package">
+<h3>Short Cultural Experience</h3>
+<p>A beautiful introduction to traditional Bihar.</p>
+<div class="price">₹XX,XXX</div>
+<div class="usd">US$XXX</div>
+<div class="per">Starting price per person | 3 Days</div>
+<ul>
+<li>Traditional welcome</li>
+<li>Selected cultural ceremonies</li>
+<li>Authentic Bihari cuisine</li>
+<li>Guided local experiences</li>
+<li>Local assistance</li>
+</ul>
+<a href="#contact" class="btn">ENQUIRE NOW →</a>
+</div>
+
+<div class="package featured">
+<div class="popular">★ MOST POPULAR EXPERIENCE</div>
+<h3>Traditional Wedding Experience</h3>
+<p>Immerse yourself in the beautiful traditions of a Bihari wedding.</p>
+<div class="price">₹XX,XXX</div>
+<div class="usd">US$XXX</div>
+<div class="per">Starting price per person | 5–6 Days</div>
+<ul>
+<li>Traditional welcome and hospitality</li>
+<li>Haldi and Mehndi celebrations</li>
+<li>Matkor and Mandap Puja</li>
+<li>Baraat and Vivah experiences</li>
+<li>Traditional food and cultural activities</li>
+<li>Local coordination and assistance</li>
+</ul>
+<a href="#contact" class="btn">BOOK YOUR EXPERIENCE →</a>
+</div>
+
+<div class="package">
+<h3>Bespoke Wedding Journey</h3>
+<p>A personalised wedding and cultural journey designed around your vision.</p>
+<div class="price">Custom Quote</div>
+<div class="usd">INR / USD</div>
+<div class="per">Price based on requirements and duration</div>
+<ul>
+<li>Complete wedding organisation</li>
+<li>Venue and decoration coordination</li>
+<li>Traditional wedding ceremonies</li>
+<li>Guest accommodation arrangements</li>
+<li>Travel and hospitality coordination</li>
+<li>Personalised itinerary</li>
+</ul>
+<a href="#contact" class="btn">PLAN YOUR WEDDING →</a>
+</div>
+
+</div>
+
+<p style="text-align:center;font-size:11px;color:#c9bdb5;margin-top:30px;line-height:2">
+All prices are indicative starting prices and subject to final quotation. Actual pricing depends on travel dates, guest count, accommodation, selected ceremonies and services. USD pricing will be confirmed at the time of enquiry.
+</p>
+</section>
+
