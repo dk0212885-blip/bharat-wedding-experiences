@@ -1,337 +1,229 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bharat Wedding Experiences | Discover Indian Traditions</title>
-<meta name="description" content="Experience authentic Bihari weddings, Indian rituals, cultural journeys and traditional celebrations with Bharat Wedding Experiences.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Experience authentic Bihari weddings, temples, rituals and cultural journeys. हिंदी और English.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,sans-serif;color:#30251f;background:#fffdf8}
-:root{--gold:#bd9654;--dark:#281a18;--cream:#fffaf1}
-header{height:85px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fffdf8;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0000000c}
-.logo{font:700 23px 'Playfair Display';color:#792c32}
-.logo span{display:block;font:10px Poppins;letter-spacing:3px;color:#9b7945;margin-top:5px}
-nav{display:flex;gap:25px}
-nav a{color:#40352d;text-decoration:none;font-size:12px}
-nav a:hover{color:var(--gold)}
-.menu{display:none;background:none;border:0;font-size:25px}
-.hero{min-height:650px;background:linear-gradient(90deg,rgba(28,16,13,.9),rgba(28,16,13,.25)),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=90') center/cover;display:flex;align-items:center;padding:70px 10%;color:white}
-.hero-content{max-width:680px}
-.eyebrow{font-size:11px;letter-spacing:4px;color:#e7c47e;text-transform:uppercase}
-h1{font:600 clamp(43px,6vw,76px)/1.12 'Playfair Display';margin:24px 0}
-.hero p{font-size:15px;line-height:2;max-width:570px;color:#f5e9dc}
-.btn{display:inline-block;margin-top:28px;padding:15px 28px;background:var(--gold);color:white;text-decoration:none;font-size:12px;letter-spacing:1px;border:0;cursor:pointer}
-.btn:hover{background:#98713b}
-section{padding:90px 8%}
-.section-head{text-align:center;max-width:750px;margin:0 auto 45px}
-.section-head small{color:#a17a42;letter-spacing:3px;font-size:11px}
-.section-head h2{font:600 clamp(30px,4vw,44px) 'Playfair Display';margin:14px 0;color:#382522}
-.section-head p{font-size:13px;line-height:2;color:#777}
-.intro{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.intro img{width:100%;height:440px;object-fit:cover}
-.intro h2{font:600 42px 'Playfair Display';margin:15px 0}
-.intro p{font-size:13px;line-height:2.1;color:#777}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.card{background:white;box-shadow:0 8px 30px #3b25100d}
-.card img{width:100%;height:245px;object-fit:cover}
-.card-content{padding:24px}
-.card h3{font:600 23px 'Playfair Display';margin-bottom:12px;color:#4b2927}
-.card p{font-size:12px;line-height:1.9;color:#777}
-.rituals{background:#f8f2e8}
-.ritual-list{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.ritual{padding:26px 17px;background:#fffdf8;text-align:center;border:1px solid #eee3d2}
-.ritual h3{font:600 20px 'Playfair Display';margin:12px 0;color:#7a3835}
-.ritual p{font-size:11px;line-height:1.8;color:#777}
-.packages{background:#30201e;color:white}
-.packages .section-head h2{color:white}
-.packages .section-head p{color:#d2c4b8}
-.package{padding:32px;background:#3b2925;border:1px solid #695047;position:relative}
-.package.featured{border:1px solid #d6ad69}
-.package h3{font:600 25px 'Playfair Display';color:#e6c48c}
-.package .price{font:600 29px 'Playfair Display';color:#e6c48c;margin:20px 0 5px}
-.package .usd{font-size:20px;color:white}
-.package .per{font-size:11px;color:#c9bdb5}
-.package ul{padding-left:18px;margin-top:18px}
-.package li{font-size:12px;line-height:2.3;color:#eee}
-.package .btn{margin-top:22px}
-.package .popular{font-size:10px;letter-spacing:2px;color:#e6c48c;margin-bottom:15px}
-.package .price-note{font-size:10px;color:#c9bdb5;line-height:1.8;margin-top:12px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gallery img{width:100%;height:260px;object-fit:cover}
-.banner{background:linear-gradient(#281a18cc,#281a18cc),url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center;color:white;padding:100px 10%}
-.banner h2{font:600 43px 'Playfair Display';margin:15px}
-.banner p{font-size:13px;line-height:2}
-.contact{background:#f8f2e8}
-.contact-box{max-width:750px;margin:auto;text-align:center;background:white;padding:45px 25px}
-.contact-box p{font-size:13px;color:#777;line-height:2}
-footer{background:#211614;color:#ddd;padding:45px 8%;text-align:center}
-footer h3{font:600 27px 'Playfair Display';color:#e7c47e}
-footer p{font-size:11px;line-height:2;margin-top:12px;color:#c9bdb5}
-@media(max-width:800px){
-header{padding:0 5%}.logo{font-size:18px}
-nav{display:none;position:absolute;top:85px;left:0;width:100%;background:white;padding:25px;flex-direction:column}
-nav.open{display:flex}.menu{display:block}
-.intro{grid-template-columns:1fr;gap:25px}
-.cards{grid-template-columns:1fr}
-.ritual-list{grid-template-columns:repeat(2,1fr)}
-.gallery{grid-template-columns:repeat(2,1fr)}
-.hero{min-height:570px;padding:55px 7%}
-section{padding:65px 6%}
-}
-@media(max-width:450px){.ritual-list,.gallery{grid-template-columns:1fr}.gallery img{height:230px}}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:14px/1.9 Poppins,'Noto Sans Devanagari',sans-serif;color:#30251f;background:#fffdf8}
+body.en .h,body.hi .e{display:none}
+h1,h2,h3,.logo{font-family:'Playfair Display','Noto Sans Devanagari',serif;line-height:1.35}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:9;background:#fffdf8;box-shadow:0 2px 12px #0001;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 5%}
+.logo{font-size:22px;color:#792c32}
+nav{display:flex;flex-wrap:wrap;gap:16px;font-size:12px}
+.btn{display:inline-block;background:#bd9654;color:#fff;border:0;padding:12px 24px;font:600 12px Poppins,'Noto Sans Devanagari';cursor:pointer;margin-top:14px}
+#lang{margin:0;background:#792c32}
+.photo{color:#fff;text-align:center;padding:110px 8%;background:linear-gradient(#281a18bb,#281a18bb),url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85') center/cover}
+.photo.two{background-image:linear-gradient(#281a18cc,#281a18cc),url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1800&q=85')}
+h1{font-size:clamp(34px,6vw,70px);margin-bottom:18px}
+section{padding:70px 7%}
+h2{font-size:clamp(28px,4vw,42px);text-align:center;color:#792c32;margin-bottom:12px}
+.lead{text-align:center;max-width:760px;margin:0 auto 36px}
+h3{font-size:21px;color:#792c32;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #eee3d2;box-shadow:0 8px 30px #3b25100d;padding:22px}
+.card img,.slot img{display:block;width:100%;height:220px;object-fit:cover;margin-bottom:14px}
+.cream{background:#f8f2e8}
+.dark{background:#30201e;color:#eee}
+.dark h2,.dark h3{color:#e6c48c}
+.dark .card{background:#3b2925;border-color:#695047;box-shadow:none}
+.price{font:600 27px 'Playfair Display',serif;color:#bd9654}
+ul{padding-left:18px}
+details{max-width:800px;margin:auto;padding:12px 0;border-bottom:1px solid #ddd}
+summary{font-weight:600;cursor:pointer}
+input,textarea,select{width:100%;padding:12px;margin-top:10px;border:1px solid #ccb;font:inherit}
+footer{background:#211614;color:#ddd;text-align:center;padding:45px 7%}
+
+/* Premium layer */
+body{font-size:16px}
+section{padding:110px 7%}
+h2{font-size:clamp(34px,5vw,58px)}
+h2:after{content:"❖";display:block;color:#bd9654;font-size:18px}
+#home{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background-image:linear-gradient(#281a1899,#281a18cc),url('https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=2200&q=90');transition:background-image 1s}
+#home h1{font-size:clamp(42px,7.5vw,100px);max-width:1100px}
+#home p{font-size:18px;max-width:760px}
+.grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.card{padding:30px;border-top:4px solid #bd9654}
+.card img,.slot img{height:340px}
+.btn{padding:16px 32px;font-size:14px}
+#gal{grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:14px}
+#gal img{height:400px;margin:0}
+.show{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:6px;background:#281a18;padding:6px}
+.show figure{position:relative;height:500px;background:#30201e}
+.show img{width:100%;height:100%;object-fit:cover}
+.show figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 20px;color:#fff;font:600 28px 'Playfair Display','Noto Sans Devanagari';background:linear-gradient(transparent,#000c)}
+.show a,.credit{font:11px Poppins;opacity:.75;display:block}
+@media(max-width:500px){.show,#gal{grid-template-columns:1fr}.show figure{height:360px}.grid{grid-template-columns:1fr}}
 </style>
-</head>
-<body>
+<style>.all{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.all a{border:1px solid #bd9654;padding:8px 16px}.big{width:100%;max-height:620px;object-fit:cover}.wrap{max-width:1000px;margin:auto;font-size:18px}</style></head>
+<body class="en">
+<div id="site">
+<header><a href="#home" class="logo">Bharat Wedding Experiences</a>
+<nav><a href="#about">[[About|हमारे बारे में]]</a><a href="#experiences">[[Experiences|अनुभव]]</a><a href="#rituals">[[Rituals|रस्में]]</a><a href="#places">[[Temples & Places|मंदिर और स्थल]]</a><a href="#packages">[[Packages|पैकेज]]</a><a href="#gallery">[[Gallery|गैलरी]]</a><a href="#contact">[[Contact|संपर्क]]</a></nav>
+<button class="btn" id="lang">हिंदी / English</button></header>
 
-<header>
-<div class="logo">Bharat Wedding Experiences
-<span>TRADITIONS • CULTURE • CELEBRATIONS</span></div>
-<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-<nav>
-<a href="#home">HOME</a>
-<a href="#experiences">EXPERIENCES</a>
-<a href="#rituals">RITUALS</a>
-<a href="#packages">PACKAGES</a>
-<a href="#about">ABOUT</a>
-<a href="#contact">CONTACT</a>
-</nav>
-</header>
-
-<main>
-<section class="hero" id="home">
-<div class="hero-content">
-<div class="eyebrow">A Journey Into Indian Traditions</div>
-<h1>Experience the Traditions. Celebrate the Culture.</h1>
-<p>Discover the magic of traditional Bihari weddings. Experience beautiful rituals, vibrant celebrations, authentic cuisine and the warmth of Indian culture.</p>
-<a href="#experiences" class="btn">EXPLORE EXPERIENCES →</a>
+<div class="photo" id="home">
+<p>[[A Journey Into Indian Traditions|भारतीय परंपराओं की यात्रा]]</p>
+<h1>[[Experience the Traditions. Celebrate the Culture.|परंपराओं को जिएँ। संस्कृति का उत्सव मनाएँ।]]</h1>
+<p>[[Discover the magic of traditional Bihari weddings: beautiful rituals, vibrant celebrations, authentic cuisine and the warmth of Indian culture.|पारंपरिक बिहारी विवाह का आनंद लें: सुंदर रस्में, रंग-बिरंगे उत्सव, असली स्वाद और भारतीय अपनापन।]]</p>
+<a class="btn" href="#experiences">[[Explore Experiences|अनुभव देखें]]</a>
 </div>
+
+<section id="about" class="grid">
+<img style="width:100%;height:420px;object-fit:cover" src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=1000&q=85" alt="Indian wedding ritual">
+<div><h3>[[Welcome to Bharat. More Than a Wedding, a Cultural Journey.|भारत में आपका स्वागत है। विवाह से बढ़कर, एक सांस्कृतिक यात्रा।]]</h3>
+<p>[[India is a land of extraordinary traditions, colourful celebrations and timeless rituals. We invite travellers from across the world to discover Indian culture through authentic wedding celebrations and thoughtfully organised experiences.|भारत अद्भुत परंपराओं, रंगीन उत्सवों और सदियों पुरानी रस्मों की भूमि है। हम दुनिया भर के यात्रियों को असली विवाह समारोहों के ज़रिए भारतीय संस्कृति से परिचित कराते हैं।]]</p>
+<p>[[Beginning in Bihar, our vision is to bring India's rich wedding heritage closer to the world, designed around culture, hospitality and unforgettable memories.|बिहार से शुरू होकर हमारा लक्ष्य भारत की समृद्ध विवाह विरासत को संस्कृति, आतिथ्य और यादगार पलों के साथ दुनिया तक पहुँचाना है।]]</p>
+<a class="btn" href="#director">[[Discover Our Story|हमारी कहानी]]</a></div>
 </section>
 
-<section class="intro" id="about">
-<img src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=1000&q=85" alt="Traditional Indian wedding celebration">
-<div>
-<div class="eyebrow">WELCOME TO BHARAT</div>
-<h2>More Than a Wedding. A Cultural Journey.</h2>
-<p>India is a land of extraordinary traditions, colourful celebrations and timeless rituals. At Bharat Wedding Experiences, we invite travellers from across the world to discover the beauty of Indian culture through authentic wedding celebrations and thoughtfully organised cultural experiences.</p>
-<p>Beginning in Bihar, our vision is to bring India's rich wedding heritage closer to the world, with experiences designed around culture, hospitality and unforgettable memories.</p>
-<a href="#contact" class="btn">DISCOVER OUR STORY →</a>
-</div>
-</section>
+<section id="director" class="cream"><h2>[[Our Director|हमारे निदेशक]]</h2>
+<div class="lead"><h3>Mr. Durgesh Kumar</h3><p>[[Director of the company. He leads guest hospitality and wedding arrangements.|कंपनी के निदेशक। अतिथि सत्कार और विवाह व्यवस्था का नेतृत्व करते हैं।]]</p>
+<p><a href="tel:+916205907076">+91 62059 07076</a> | <a href="mailto:dk0212885@gmail.com">dk0212885@gmail.com</a></p></div></section>
 
-<section id="experiences">
-<div class="section-head">
-<small>WHAT WE OFFER</small>
-<h2>Discover Our Experiences</h2>
-<p>Whether you wish to witness an authentic Indian wedding or organise a complete traditional celebration, we create meaningful experiences for you.</p>
-</div>
-<div class="cards">
-<div class="card">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Indian wedding">
-<div class="card-content">
-<h3>Authentic Wedding Experiences</h3>
-<p>Become part of the atmosphere of a traditional Indian wedding. Witness ceremonies, music, family celebrations, traditional attire and authentic hospitality, subject to the family's consent.</p>
-<a class="btn" href="#contact">ENQUIRE NOW →</a>
-</div></div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=85" alt="Wedding decorations">
-<div class="card-content">
-<h3>Complete Wedding Organisation</h3>
-<p>We organise traditional weddings with thoughtful planning, venue coordination, ceremonies, decoration, hospitality, catering and guest arrangements.</p>
-<a class="btn" href="#contact">PLAN YOUR WEDDING →</a>
-</div></div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Indian cultural gathering">
-<div class="card-content">
-<h3>Indian Cultural Experiences</h3>
-<p>Explore traditional customs, village culture, local cuisine, music, heritage and the beautiful traditions of Bihar.</p>
-<a class="btn" href="#contact">EXPLORE CULTURE →</a>
-</div></div>
-</div>
-</section>
+<section id="experiences"><h2>[[Discover Our Experiences|हमारे अनुभव]]</h2>
+<p class="lead">[[Witness an authentic wedding or organise a complete traditional celebration.|असली भारतीय विवाह देखें या पूरा पारंपरिक समारोह आयोजित कराएँ।]]</p>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Wedding"><h3>[[Authentic Wedding Experiences|असली विवाह अनुभव]]</h3><p>[[Witness ceremonies, music, family celebrations, traditional attire and hospitality, subject to the family's consent.|परिवार की सहमति से रस्में, संगीत, पारिवारिक उत्सव, पारंपरिक पहनावा और आतिथ्य देखें।]]</p><a class="btn" href="#contact">[[Enquire Now|पूछताछ करें]]</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=85" alt="Wedding rings"><h3>[[Complete Wedding Organisation|संपूर्ण विवाह आयोजन]]</h3><p>[[Planning, venue, ceremonies, mandap decoration, catering, photography and guest arrangements.|योजना, स्थल, रस्में, मंडप सजावट, भोजन, फ़ोटोग्राफ़ी और अतिथि व्यवस्था।]]</p><a class="btn" href="#contact">[[Plan Your Wedding|विवाह की योजना बनाएँ]]</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=85" alt="Family gathering"><h3>[[Indian Cultural Experiences|भारतीय सांस्कृतिक अनुभव]]</h3><p>[[Village culture, local cuisine, Madhubani art, folk music and the heritage of Bihar.|ग्रामीण संस्कृति, स्थानीय व्यंजन, मधुबनी कला, लोक संगीत और बिहार की विरासत।]]</p><a class="btn" href="#contact">[[Explore Culture|संस्कृति देखें]]</a></div>
+</div></section>
 
-<section class="rituals" id="rituals">
-<div class="section-head">
-<small>THE BEAUTY OF TRADITION</small>
-<h2>Explore Traditional Rituals</h2>
-<p>Every ceremony tells a story. Discover the rituals that make Indian weddings so special. Ceremonies vary by family and community.</p>
-</div>
-<div class="ritual-list">
-<div class="ritual"><h3>Tilak</h3><p>A traditional ceremony marking the formal welcome and blessings between families.</p></div>
-<div class="ritual"><h3>Haldi</h3><p>A joyful pre-wedding ritual involving turmeric, blessings and celebration.</p></div>
-<div class="ritual"><h3>Mehndi</h3><p>An artistic celebration of beautiful henna designs, music and togetherness.</p></div>
-<div class="ritual"><h3>Matkor</h3><p>A traditional Bihari wedding ritual connected with ceremonial earth gathering.</p></div>
-<div class="ritual"><h3>Mandap Puja</h3><p>Traditional prayers and blessings before the wedding ceremony.</p></div>
-<div class="ritual"><h3>Baraat</h3><p>A lively wedding procession filled with music, dance and celebration.</p></div>
-<div class="ritual"><h3>Vivah</h3><p>The sacred wedding ceremony celebrating the union of two people.</p></div>
-<div class="ritual"><h3>Bidai</h3><p>An emotional farewell ceremony marking a new chapter in married life.</p></div>
-<div class="ritual"><h3>Mundan</h3><p>A traditional childhood ceremony involving the first haircut, observed by many families.</p></div>
-<div class="ritual"><h3>Traditional Music</h3><p>Experience regional folk songs, performances and cultural entertainment.</p></div>
-<div class="ritual"><h3>Traditional Cuisine</h3><p>Taste authentic Bihari dishes and regional festive delicacies.</p></div>
-<div class="ritual"><h3>Family Celebrations</h3><p>Discover the warmth of Indian hospitality and family traditions.</p></div>
-</div>
-</section>
+<section id="rituals" class="cream"><h2>[[Explore Traditional Rituals|पारंपरिक रस्में]]</h2>
+<p class="lead">[[Ceremonies and their order vary by family and community.|रस्में और उनका क्रम परिवार और समुदाय के अनुसार बदलते हैं।]]</p>
+<div class="grid" id="rit"></div></section>
 
-<section class="packages" id="packages">
-<div class="section-head">
-<small>YOUR JOURNEY STARTS HERE</small>
-<h2>Experience Packages</h2>
-<p>Flexible experiences designed around your interests, travel dates and cultural preferences.</p>
-</div>
-<div class="cards">
-<div class="package">
-<h3>3 Day Experience</h3>
-<p>A short introduction to Indian wedding culture.</p>
-<ul>
-<li>Welcome and cultural introduction</li>
-<li>Selected traditional ceremonies</li>
-<li>Local cuisine experience</li>
-<li>Guided cultural activities</li>
-</ul>
-<a href="#contact" class="btn">GET DETAILS →</a>
-</div>
-<div class="package">
-<h3>5–6 Day Experience</h3>
-<p>A deeper journey into the traditions of Bihar.</p>
-<ul>
-<li>Welcome and traditional hospitality</li>
-<li>Haldi and Mehndi experiences</li>
-<li>Matkor and Mandap Puja</li>
-<li>Baraat and Vivah celebrations</li>
-<li>Traditional food and cultural tours</li>
-</ul>
-<a href="#contact" class="btn">GET DETAILS →</a>
-</div>
-<div class="package">
-<h3>Custom Experience</h3>
-<p>A personalised journey created around your interests.</p>
-<ul>
-<li>Custom itinerary and duration</li>
-<li>Selected wedding ceremonies</li>
-<li>Accommodation coordination</li>
-<li>Travel and local assistance</li>
-<li>Special cultural arrangements</li>
-</ul>
-<a href="#contact" class="btn">GET DETAILS →</a>
-</div>
-</div>
-</section>
+<section id="places"><h2>[[Temples and Sacred Places|मंदिर और पवित्र स्थल]]</h2>
+<p class="lead">[[Add darshan and heritage visits to your journey. A temple wedding can be arranged only where temple rules and legal requirements allow.|अपनी यात्रा में दर्शन और विरासत भ्रमण जोड़ें। मंदिर विवाह वहीं संभव है जहाँ मंदिर के नियम और कानूनी शर्तें अनुमति दें।]]</p>
+<div class="grid" id="pl"></div></section>
 
-<section>
-<div class="section-head">
-<small>MEMORIES THAT LAST FOREVER</small>
-<h2>A Glimpse of Indian Celebrations</h2>
-<p>Colours, traditions, emotions and unforgettable moments.</p>
-</div>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=85" alt="Indian wedding ceremony">
-<img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=85" alt="Wedding decoration">
-<img src="https://images.unsplash.com/photo-1597157639073-69284dc0fdaf?auto=format&fit=crop&w=700&q=85" alt="Wedding celebration">
-<img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=700&q=85" alt="Indian wedding event">
-<img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=85" alt="Wedding couple">
-<img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=700&q=85" alt="Wedding venue">
-</div>
-</section>
+<section class="cream"><h2>[[Your Wedding Journey, Day by Day|दिन-प्रतिदिन विवाह यात्रा]]</h2>
+<div class="grid">
+<div class="card"><h3>[[Day 1|पहला दिन]]</h3>[[Welcome, attire fitting and family introductions.|स्वागत, परिधान और परिवार से परिचय।]]</div>
+<div class="card"><h3>[[Day 2|दूसरा दिन]]</h3>[[Tilak, Matkor and folk songs.|तिलक, मटकोर और लोकगीत।]]</div>
+<div class="card"><h3>[[Day 3|तीसरा दिन]]</h3>[[Haldi, Mehndi, music and dance.|हल्दी, मेहंदी, संगीत और नृत्य।]]</div>
+<div class="card"><h3>[[Day 4|चौथा दिन]]</h3>[[Mandap Puja, Baraat, Vivah and feast.|मंडप पूजा, बारात, विवाह और भोज।]]</div>
+<div class="card"><h3>[[Day 5|पाँचवाँ दिन]]</h3>[[Bidai, temple visit and departure.|विदाई, मंदिर दर्शन और प्रस्थान।]]</div>
+</div></section>
 
-<section class="banner">
-<div class="eyebrow">YOUR JOURNEY INTO INDIA BEGINS HERE</div>
-<h2>Come as a Traveller.<br>Leave with Memories.</h2>
-<p>Experience the traditions, celebrations and hospitality that make India unforgettable.</p>
-<a href="#contact" class="btn">START YOUR JOURNEY →</a>
-</section>
+<section class="dark" id="packages"><h2>[[Experience Packages|अनुभव पैकेज]]</h2>
+<p class="lead">[[Flexible experiences around your interests, travel dates and preferences.|आपकी रुचि, यात्रा तिथि और पसंद के अनुसार लचीले अनुभव।]]</p>
+<div class="grid">
+<div class="card"><h3>[[3 Day Experience|3 दिन का अनुभव]]</h3><ul><li>[[Welcome and cultural introduction|स्वागत और सांस्कृतिक परिचय]]</li><li>[[Selected ceremonies|चुनिंदा रस्में]]</li><li>[[Local cuisine and guided activities|स्थानीय भोजन और गाइड के साथ गतिविधियाँ]]</li></ul><a class="btn" href="#contact">[[Get Details|विवरण लें]]</a></div>
+<div class="card"><h3>[[5–6 Day Experience|5–6 दिन का अनुभव]]</h3><ul><li>[[Traditional hospitality|पारंपरिक आतिथ्य]]</li><li>[[Haldi, Mehndi, Matkor, Mandap Puja|हल्दी, मेहंदी, मटकोर, मंडप पूजा]]</li><li>[[Baraat, Vivah, food and cultural tours|बारात, विवाह, भोजन और भ्रमण]]</li></ul><a class="btn" href="#contact">[[Get Details|विवरण लें]]</a></div>
+<div class="card"><h3>[[Custom Experience|मनपसंद अनुभव]]</h3><ul><li>[[Custom itinerary and ceremonies|अपनी पसंद का कार्यक्रम और रस्में]]</li><li>[[Accommodation and travel help|ठहरने और यात्रा में सहायता]]</li><li>[[Special cultural arrangements|विशेष सांस्कृतिक व्यवस्था]]</li></ul><a class="btn" href="#contact">[[Get Details|विवरण लें]]</a></div>
+</div></section>
 
-<section class="contact" id="contact">
-<div class="section-head">
-<small>LET'S CONNECT</small>
-<h2>Plan Your Cultural Journey</h2>
-<p>Tell us about your interests, preferred dates and the experiences you wish to discover. Our team will help you plan your journey.</p>
+<section class="dark"><h2>[[Choose Your Experience|अपना अनुभव चुनें]]</h2>
+<p class="lead">[[Starting prices per person for Indian and international guests.|भारतीय और विदेशी अतिथियों के लिए प्रति व्यक्ति शुरुआती मूल्य।]]</p>
+<div class="grid">
+<div class="card"><h3>[[Short Cultural Experience (3 Days)|लघु सांस्कृतिक अनुभव (3 दिन)]]</h3><div class="price">₹41,850 | US$450</div><p>[[Welcome, ceremonies, Bihari cuisine, local guide and assistance.|स्वागत, रस्में, बिहारी भोजन, स्थानीय गाइड और सहायता।]]</p><a class="btn" href="#contact">[[Enquire Now|पूछताछ करें]]</a></div>
+<div class="card" style="border-color:#d6ad69"><small>★ [[Most Popular|सबसे लोकप्रिय]]</small><h3>[[Traditional Wedding Experience (5–6 Days)|पारंपरिक विवाह अनुभव (5–6 दिन)]]</h3><div class="price">₹1,62,750 | US$1,750</div><p>[[Hospitality, Haldi, Mehndi, Matkor, Mandap Puja, Baraat, Vivah, food and coordination.|आतिथ्य, हल्दी, मेहंदी, मटकोर, मंडप पूजा, बारात, विवाह, भोजन और समन्वय।]]</p><a class="btn" href="#contact">[[Book Your Experience|बुक करें]]</a></div>
+<div class="card"><h3>[[Bespoke Wedding Journey|विशेष विवाह यात्रा]]</h3><div class="price">[[Custom Quote|अनुकूल मूल्य]] (INR / USD)</div><p>[[Complete organisation, venue, decoration, ceremonies, guest stay, travel and personal itinerary.|संपूर्ण आयोजन, स्थल, सजावट, रस्में, अतिथि आवास, यात्रा और निजी कार्यक्रम।]]</p><a class="btn" href="#contact">[[Plan Your Wedding|विवाह की योजना बनाएँ]]</a></div>
+</div></section>
+
+<section class="cream"><h2>[[Premium Daily Packages|प्रीमियम दैनिक पैकेज]]</h2>
+<p class="lead">[[Per person, per day.|प्रति व्यक्ति, प्रति दिन।]]</p>
+<div class="grid" id="plans"></div>
+<p class="lead" style="margin-top:24px">[[All prices are indicative and subject to final quotation. INR is calculated at about ₹93 per US$. Flights and visa fees are extra.|सभी मूल्य सांकेतिक हैं, अंतिम कोटेशन के अधीन। रुपये का हिसाब लगभग ₹93 प्रति डॉलर पर है। हवाई टिकट और वीज़ा शुल्क अलग।]]</p></section>
+
+<section id="gallery"><h2>[[A Glimpse of Indian Celebrations|भारतीय उत्सवों की झलक]]</h2>
+<p class="lead">[[Colours, traditions, emotions and unforgettable moments.|रंग, परंपराएँ, भावनाएँ और अविस्मरणीय पल।]]</p>
+<div class="grid" id="gal"></div></section>
+
+<div class="photo two"><h2 style="color:#fff">[[Come as a Traveller. Leave with Memories.|यात्री बनकर आएँ, यादें लेकर जाएँ।]]</h2><a class="btn" href="#contact">[[Start Your Journey|यात्रा शुरू करें]]</a></div>
+
+<section><h2>[[Common Questions|सामान्य प्रश्न]]</h2>
+<details><summary>[[Can foreign guests join?|क्या विदेशी अतिथि आ सकते हैं?]]</summary>[[Yes. Please get the correct Indian visa before booking travel.|हाँ। यात्रा बुक करने से पहले सही भारतीय वीज़ा लें।]]</details>
+<details><summary>[[What should I wear?|क्या पहनें?]]</summary>[[Modest, colourful clothes. We help arrange saree, lehenga or kurta.|शालीन रंगीन कपड़े। साड़ी, लहंगा या कुर्ते की व्यवस्था में हम मदद करते हैं।]]</details>
+<details><summary>[[When should I book?|कब बुक करें?]]</summary>[[Ideally 2 to 3 months ahead, as dates depend on season and muhurat.|2 से 3 महीने पहले, क्योंकि तारीख़ें मौसम और मुहूर्त पर निर्भर हैं।]]</details></section>
+
+<section class="cream" id="contact"><h2>[[Plan Your Cultural Journey|अपनी सांस्कृतिक यात्रा की योजना बनाएँ]]</h2>
+<p class="lead">Mr. Durgesh Kumar, [[Director|निदेशक]]<br><a href="tel:+916205907076">+91 62059 07076</a> | <a href="mailto:dk0212885@gmail.com">dk0212885@gmail.com</a><br>[[Bihar, India. Serving guests from across the world.|बिहार, भारत। दुनिया भर के अतिथियों की सेवा में।]]</p>
+<form id="f" style="max-width:600px;margin:auto"><input name="n" required placeholder="Name / नाम"><input name="c" placeholder="Country / देश"><textarea name="m" rows="4" placeholder="Package, dates, guests / पैकेज, तारीख़, अतिथि"></textarea>
+<button class="btn">[[Send on WhatsApp|व्हाट्सऐप पर भेजें]]</button> <a class="btn" href="mailto:dk0212885@gmail.com">[[Send an Email|ईमेल भेजें]]</a></form></section>
+
+<section id="pages"><h2><span class="e">Explore All Pages</span><span class="h">सभी पेज देखें</span></h2><div class="all"><a href="about.html"><span class="e">About Us</span><span class="h">हमारे बारे में</span></a><a href="director.html"><span class="e">Our Director</span><span class="h">हमारे निदेशक</span></a><a href="services.html"><span class="e">Our Services</span><span class="h">हमारी सेवाएँ</span></a><a href="journey.html"><span class="e">Five Day Journey</span><span class="h">पाँच दिन की यात्रा</span></a><a href="tilak.html"><span class="e">Tilak</span><span class="h">तिलक</span></a><a href="haldi.html"><span class="e">Haldi</span><span class="h">हल्दी</span></a><a href="mehndi.html"><span class="e">Mehndi</span><span class="h">मेहंदी</span></a><a href="matkor.html"><span class="e">Matkor</span><span class="h">मटकोर</span></a><a href="mandap.html"><span class="e">Mandap Puja</span><span class="h">मंडप पूजा</span></a><a href="baraat.html"><span class="e">Baraat</span><span class="h">बारात</span></a><a href="vivah.html"><span class="e">Vivah</span><span class="h">विवाह</span></a><a href="bidai.html"><span class="e">Bidai</span><span class="h">विदाई</span></a><a href="mahavir.html"><span class="e">Mahavir Mandir Patna</span><span class="h">महावीर मंदिर पटना</span></a><a href="patnasahib.html"><span class="e">Patna Sahib</span><span class="h">पटना साहिब</span></a><a href="vishnupad.html"><span class="e">Vishnupad Gaya</span><span class="h">विष्णुपद गया</span></a><a href="bodhgaya.html"><span class="e">Bodh Gaya</span><span class="h">बोधगया</span></a><a href="punaura.html"><span class="e">Punaura Dham</span><span class="h">पुनौरा धाम</span></a><a href="mundeshwari.html"><span class="e">Mundeshwari</span><span class="h">मुंडेश्वरी</span></a><a href="nalanda.html"><span class="e">Nalanda</span><span class="h">नालंदा</span></a><a href="rajgir.html"><span class="e">Rajgir</span><span class="h">राजगीर</span></a><a href="food.html"><span class="e">Bihari Food</span><span class="h">बिहारी भोजन</span></a><a href="madhubani.html"><span class="e">Madhubani Art</span><span class="h">मधुबनी कला</span></a><a href="music.html"><span class="e">Wedding Music</span><span class="h">विवाह संगीत</span></a><a href="attire.html"><span class="e">Wedding Attire</span><span class="h">विवाह परिधान</span></a><a href="travel.html"><span class="e">Travel Guide</span><span class="h">यात्रा गाइड</span></a></div></section>
+<footer><h3 style="color:#e7c47e">Bharat Wedding Experiences</h3><p>[[Traditions • Culture • Celebrations|परंपरा • संस्कृति • उत्सव]]<br>Mr. Durgesh Kumar | +91 62059 07076 | dk0212885@gmail.com<br>© 2026 Bharat Wedding Experiences Private Limited. All Rights Reserved.<br>Bihar, India</p></footer>
 </div>
-<div class="contact-box">
-<h2 style="font-family:'Playfair Display';margin-bottom:15px">Start Your Enquiry</h2>
-<p>For wedding experiences, complete wedding organisation and cultural tours, please contact our team.</p>
-<a class="btn" href="mailto:">SEND AN EMAIL ENQUIRY →</a>
-<p style="margin-top:20px">Bihar, India | Serving guests from across the world</p>
-</div>
-</section>
-</main>
+<script>
+const $=id=>document.getElementById(id);
+const T=(e,h)=>`<span class="e">${e}</span><span class="h">${h}</span>`;
+const cards=(id,list)=>$(id).innerHTML=list.map(([e,h,de,dh])=>`<div class="card"><h3>${T(e,h)}</h3>${T(de,dh)}</div>`).join('');
+cards('rit',[
+["Tilak","तिलक","The bride's family formally welcomes the groom with tilak and gifts.","वधू पक्ष तिलक और उपहारों से वर का औपचारिक स्वागत करता है।"],
+["Haldi","हल्दी","Elders apply turmeric with blessings and songs.","बड़े-बुज़ुर्ग आशीर्वाद और गीतों के साथ हल्दी लगाते हैं।"],
+["Mehndi","मेहंदी","Henna designs, music and togetherness.","मेहंदी के सुंदर डिज़ाइन, संगीत और अपनापन।"],
+["Matkor","मटकोर","Women gather ceremonial earth while singing folk songs.","महिलाएँ लोकगीत गाते हुए पूजा की मिट्टी लाती हैं।"],
+["Mandap Puja","मंडप पूजा","Prayers and blessings at the decorated mandap.","सजे हुए मंडप में पूजा और आशीर्वाद।"],
+["Baraat","बारात","The groom arrives in a lively procession with music and dance.","बाजे-गाजे और नृत्य के साथ वर की बारात आती है।"],
+["Vivah","विवाह","Jaimala, kanyadaan, pheras and sindoor daan.","जयमाला, कन्यादान, फेरे और सिंदूरदान।"],
+["Bidai","विदाई","An emotional farewell as married life begins.","नए जीवन की शुरुआत पर भावुक विदाई।"],
+["Mundan","मुंडन","A child's first haircut, observed by many families.","बच्चे का पहला मुंडन, कई परिवारों की परंपरा।"],
+["Traditional Music","पारंपरिक संगीत","Regional folk songs, shehnai and performances.","क्षेत्रीय लोकगीत, शहनाई और प्रस्तुतियाँ।"],
+["Traditional Cuisine","पारंपरिक भोजन","Litti chokha, thekua, khaja and festive dishes.","लिट्टी-चोखा, ठेकुआ, खाजा और उत्सव के व्यंजन।"],
+["Family Celebrations","पारिवारिक उत्सव","The warmth of Indian hospitality and family traditions.","भारतीय आतिथ्य और पारिवारिक परंपराओं की गर्माहट।"]]);
+const places=[
+["mahavir","Mahavir Mandir, Patna","महावीर मंदिर, पटना","A famous Hanuman temple near Patna Junction.","पटना जंक्शन के पास प्रसिद्ध हनुमान मंदिर।"],
+["patnasahib","Takht Sri Patna Sahib","तख्त श्री पटना साहिब","Sacred Sikh shrine at the birthplace of Guru Gobind Singh.","गुरु गोबिंद सिंह जी की जन्मस्थली पर पवित्र गुरुद्वारा।"],
+["vishnupad","Vishnupad Temple, Gaya","विष्णुपद मंदिर, गया","Temple honouring the footprint of Lord Vishnu.","भगवान विष्णु के चरण-चिह्न का मंदिर।"],
+["bodhgaya","Mahabodhi Temple, Bodh Gaya","महाबोधि मंदिर, बोधगया","World Heritage site where Buddha attained enlightenment.","विश्व धरोहर, जहाँ बुद्ध को ज्ञान मिला।"],
+["punaura","Punaura Dham, Sitamarhi","पुनौरा धाम, सीतामढ़ी","Revered as the birthplace of Mata Sita.","माता सीता की जन्मस्थली के रूप में पूजित।"],
+["mundeshwari","Mundeshwari Temple, Kaimur","मुंडेश्वरी मंदिर, कैमूर","One of India's oldest functioning temples.","भारत के सबसे प्राचीन पूजित मंदिरों में एक।"],
+["nalanda","Nalanda","नालंदा","Ruins of the great ancient university.","प्राचीन महाविश्वविद्यालय के अवशेष।"],
+["rajgir","Rajgir","राजगीर","Hills, hot springs and the ropeway.","पहाड़ियाँ, गर्म जल कुंड और रोपवे।"]];
+$('pl').innerHTML=places.map(([f,e,h,de,dh])=>`<div class="card slot"><img src="photos/${f}.jpg" alt="${e}"><h3>${T(e,h)}</h3>${T(de,dh)}</div>`).join('');
+const u=i=>`https://images.unsplash.com/photo-${i}?auto=format&fit=crop&w=700&q=85`;
+$('gal').innerHTML=[u('1519741497674-611481863552'),u('1606800052052-a08af7148866'),u('1597157639073-69284dc0fdaf'),u('1532712938310-34cb3982ef74'),u('1583939003579-730e3918a45a'),...['venue','haldi','mehndi','baraat','mandap','food','jaimala'].map(n=>`photos/${n}.jpg`)].map(s=>`<div class="slot"><img src="${s}" alt="Celebration"></div>`).join('');
+$('plans').innerHTML=[["Silver","सिल्वर",150,"Welcome, one ceremony, meals, guide","स्वागत, एक रस्म, भोजन, गाइड"],["Gold","गोल्ड",250,"Silver + Haldi, Mehndi, attire help, village visit","सिल्वर + हल्दी, मेहंदी, परिधान सहायता, गाँव भ्रमण"],["Royal","रॉयल",350,"Gold + Baraat, Vivah, hotel, airport pickup","गोल्ड + बारात, विवाह, होटल, एयरपोर्ट पिकअप"],["Premium","प्रीमियम",550,"Royal + premium hotel, private car, heritage tour","रॉयल + प्रीमियम होटल, निजी कार, विरासत भ्रमण"],["Maharaja","महाराजा",1000,"Premium + luxury stay, personal host, custom plan","प्रीमियम + शाही आवास, निजी मेज़बान, विशेष कार्यक्रम"]]
+.map(([e,h,p,de,dh])=>`<div class="card"><h3>${T(e,h)}</h3><div class="price">$${p.toLocaleString('en-US')}</div><div class="price">₹${(p*93).toLocaleString('en-IN')}</div><p>${T(de,dh)}</p><a class="btn" href="#contact">${T('Choose','चुनें')}</a></div>`).join('');
+// Turn [[English|Hindi]] into both languages
+document.querySelectorAll('#site *').forEach(el=>[...el.childNodes].forEach(n=>{
+if(n.nodeType!=3||!n.textContent.includes('[['))return;
+const s=document.createElement('span');
+s.innerHTML=n.textContent.replace(/\[\[(.*?)\|(.*?)\]\]/g,(m,e,h)=>T(e,h));
+n.replaceWith(...s.childNodes);}));
+// Hide photos that are not uploaded yet
+document.querySelectorAll('.slot img').forEach(i=>{const x=()=>i.closest('.card')?i.remove():i.parentNode.remove();i.onerror=x;if(i.complete&&!i.naturalWidth)x();});
+$('lang').onclick=()=>{const b=document.body;b.className=b.className=="en"?"hi":"en";document.documentElement.lang=b.className;};
+$('f').onsubmit=e=>{e.preventDefault();const f=e.target;window.open("https://wa.me/916205907076?text="+encodeURIComponent(`Name: ${f.n.value}\nCountry: ${f.c.value}\n${f.m.value}`));};
 
-<footer>
-<h3>Bharat Wedding Experiences</h3>
-<p>TRADITIONS • CULTURE • CELEBRATIONS</p>
-<p>Experience the Traditions. Celebrate the Culture.</p>
-<p>© 2026 Bharat Wedding Experiences Private Limited. All Rights Reserved.</p>
-<p>Bihar, India</p>
-</footer>
-
+// Photos from Wikipedia, loaded in the visitor's browser
+const wiki=t=>fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(t)).then(r=>r.json()).then(d=>({src:(d.originalimage||d.thumbnail).source,page:d.content_urls.desktop.page}));
+const credit=d=>`<a class="credit" href="${d.page}" target="_blank">Photo: Wikipedia / Wikimedia Commons</a>`;
+const show=document.createElement('div');show.className='show';$('about').after(show);
+[["Weddings in India","The Sacred Wedding","पवित्र विवाह"],["Mehndi","Mehndi","मेहंदी"],["Baraat","The Grand Baraat","शाही बारात"],["Madhubani art","Madhubani Art","मधुबनी कला"],["Litti (cuisine)","Taste of Bihar","बिहार का स्वाद"],["Shehnai","Wedding Music","विवाह संगीत"]].forEach(([t,e,h])=>{
+const f=document.createElement('figure');show.append(f);
+wiki(t).then(d=>f.innerHTML=`<img src="${d.src}" alt="${e}"><figcaption>${T(e,h)}${credit(d)}</figcaption>`).catch(()=>f.remove());});
+const cs=[...document.querySelectorAll('#pl .card')];
+["Mahavir Mandir","Takht Sri Patna Sahib","Vishnupad Temple","Mahabodhi Temple","Punaura Dham","Mundeshwari Temple","Nalanda","Rajgir"].forEach((t,k)=>wiki(t).then(d=>{
+const old=cs[k].querySelector('img');if(old&&old.naturalWidth)return;if(old)old.remove();
+cs[k].insertAdjacentHTML('afterbegin',`<img src="${d.src}" alt="${t}">`);cs[k].insertAdjacentHTML('beforeend',credit(d));}).catch(()=>{}));
+</script>
+<script>try{if(localStorage.l)document.body.className=localStorage.l}catch(e){}document.getElementById('lang').addEventListener('click',()=>{try{localStorage.l=document.body.className}catch(e){}});</script>
+<div id="gt" style="display:none"></div>
+<style>#lang{display:none}.langs button{margin:0 2px;padding:6px 10px;border:1px solid #bd9654;background:#fff;color:#792c32;cursor:pointer}.skiptranslate iframe{display:none!important}body{top:0!important}</style>
+<script>
+(function(){
+const get=k=>{try{return localStorage[k]}catch(e){}},put=(k,v)=>{try{localStorage[k]=v}catch(e){}};
+const m=document.cookie.match(/googtrans=\/en\/(bn|ta)/),cur=m?m[1]:(get('l')||'en');
+const box=document.createElement('div');box.className='langs notranslate';
+[['en','English'],['hi','हिंदी'],['bn','বাংলা'],['ta','தமிழ்']].forEach(([c,n])=>{
+const b=document.createElement('button');b.textContent=n;box.append(b);
+b.onclick=()=>{const g=c=='bn'||c=='ta';
+document.cookie='googtrans='+(g?'/en/'+c+';path=/':';path=/;max-age=0');
+put('l',c=='hi'?'hi':'en');location.reload();};});
+document.querySelector('header').append(box);
+document.body.className=(cur=='hi')?'hi':'en';
+document.querySelectorAll('.logo,.h').forEach(x=>x.classList.add('notranslate'));
+if(m){window.gtInit=()=>new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'bn,ta',autoDisplay:false},'gt');
+const s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=gtInit';document.body.append(s);}
+})();
+</script>
 </body>
 </html>
-<section class="packages" id="packages">
-<div class="section-head">
-<small>YOUR JOURNEY STARTS HERE</small>
-<h2>Choose Your Experience</h2>
-<p>Discover India's beautiful traditions through carefully curated wedding and cultural experiences. Transparent starting prices for Indian and international guests.</p>
-</div>
-
-<div class="cards">
-
-<div class="package">
-<h3>Short Cultural Experience</h3>
-<p>A beautiful introduction to traditional Bihar.</p>
-<div class="price">₹XX,XXX</div>
-<div class="usd">US$XXX</div>
-<div class="per">Starting price per person | 3 Days</div>
-<ul>
-<li>Traditional welcome</li>
-<li>Selected cultural ceremonies</li>
-<li>Authentic Bihari cuisine</li>
-<li>Guided local experiences</li>
-<li>Local assistance</li>
-</ul>
-<a href="#contact" class="btn">ENQUIRE NOW →</a>
-</div>
-
-<div class="package featured">
-<div class="popular">★ MOST POPULAR EXPERIENCE</div>
-<h3>Traditional Wedding Experience</h3>
-<p>Immerse yourself in the beautiful traditions of a Bihari wedding.</p>
-<div class="price">₹XX,XXX</div>
-<div class="usd">US$XXX</div>
-<div class="per">Starting price per person | 5–6 Days</div>
-<ul>
-<li>Traditional welcome and hospitality</li>
-<li>Haldi and Mehndi celebrations</li>
-<li>Matkor and Mandap Puja</li>
-<li>Baraat and Vivah experiences</li>
-<li>Traditional food and cultural activities</li>
-<li>Local coordination and assistance</li>
-</ul>
-<a href="#contact" class="btn">BOOK YOUR EXPERIENCE →</a>
-</div>
-
-<div class="package">
-<h3>Bespoke Wedding Journey</h3>
-<p>A personalised wedding and cultural journey designed around your vision.</p>
-<div class="price">Custom Quote</div>
-<div class="usd">INR / USD</div>
-<div class="per">Price based on requirements and duration</div>
-<ul>
-<li>Complete wedding organisation</li>
-<li>Venue and decoration coordination</li>
-<li>Traditional wedding ceremonies</li>
-<li>Guest accommodation arrangements</li>
-<li>Travel and hospitality coordination</li>
-<li>Personalised itinerary</li>
-</ul>
-<a href="#contact" class="btn">PLAN YOUR WEDDING →</a>
-</div>
-
-</div>
-
-<p style="text-align:center;font-size:11px;color:#c9bdb5;margin-top:30px;line-height:2">
-All prices are indicative starting prices and subject to final quotation. Actual pricing depends on travel dates, guest count, accommodation, selected ceremonies and services. USD pricing will be confirmed at the time of enquiry.
-</p>
-</section>
-
