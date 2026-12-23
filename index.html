@@ -123,15 +123,15 @@ h2:after{content:"❖";display:block;color:#bd9654;font-size:18px}
 <section class="dark"><h2>[[Choose Your Experience|अपना अनुभव चुनें]]</h2>
 <p class="lead">[[Starting prices per person for Indian and international guests.|भारतीय और विदेशी अतिथियों के लिए प्रति व्यक्ति शुरुआती मूल्य।]]</p>
 <div class="grid">
-<div class="card"><h3>[[Short Cultural Experience (3 Days)|लघु सांस्कृतिक अनुभव (3 दिन)]]</h3><div class="price">₹41,850 | US$450</div><p>[[Welcome, ceremonies, Bihari cuisine, local guide and assistance.|स्वागत, रस्में, बिहारी भोजन, स्थानीय गाइड और सहायता।]]</p><a class="btn" href="#contact">[[Enquire Now|पूछताछ करें]]</a></div>
-<div class="card" style="border-color:#d6ad69"><small>★ [[Most Popular|सबसे लोकप्रिय]]</small><h3>[[Traditional Wedding Experience (5–6 Days)|पारंपरिक विवाह अनुभव (5–6 दिन)]]</h3><div class="price">₹1,62,750 | US$1,750</div><p>[[Hospitality, Haldi, Mehndi, Matkor, Mandap Puja, Baraat, Vivah, food and coordination.|आतिथ्य, हल्दी, मेहंदी, मटकोर, मंडप पूजा, बारात, विवाह, भोजन और समन्वय।]]</p><a class="btn" href="#contact">[[Book Your Experience|बुक करें]]</a></div>
-<div class="card"><h3>[[Bespoke Wedding Journey|विशेष विवाह यात्रा]]</h3><div class="price">[[Custom Quote|अनुकूल मूल्य]] (INR / USD)</div><p>[[Complete organisation, venue, decoration, ceremonies, guest stay, travel and personal itinerary.|संपूर्ण आयोजन, स्थल, सजावट, रस्में, अतिथि आवास, यात्रा और निजी कार्यक्रम।]]</p><a class="btn" href="#contact">[[Plan Your Wedding|विवाह की योजना बनाएँ]]</a></div>
+<div class="card"><h3>[[Short Cultural Experience (3 Days)|लघु सांस्कृतिक अनुभव (3 दिन)]]</h3><div class="price">US$450</div><p>[[Welcome, ceremonies, Bihari cuisine, local guide and assistance.|स्वागत, रस्में, बिहारी भोजन, स्थानीय गाइड और सहायता।]]</p><a class="btn" href="#contact">[[Enquire Now|पूछताछ करें]]</a></div>
+<div class="card" style="border-color:#d6ad69"><small>★ [[Most Popular|सबसे लोकप्रिय]]</small><h3>[[Traditional Wedding Experience (5–6 Days)|पारंपरिक विवाह अनुभव (5–6 दिन)]]</h3><div class="price">US$1,750</div><p>[[Hospitality, Haldi, Mehndi, Matkor, Mandap Puja, Baraat, Vivah, food and coordination.|आतिथ्य, हल्दी, मेहंदी, मटकोर, मंडप पूजा, बारात, विवाह, भोजन और समन्वय।]]</p><a class="btn" href="#contact">[[Book Your Experience|बुक करें]]</a></div>
+<div class="card"><h3>[[Bespoke Wedding Journey|विशेष विवाह यात्रा]]</h3><div class="price">[[Custom Quote|अनुकूल मूल्य]] (USD)</div><p>[[Complete organisation, venue, decoration, ceremonies, guest stay, travel and personal itinerary.|संपूर्ण आयोजन, स्थल, सजावट, रस्में, अतिथि आवास, यात्रा और निजी कार्यक्रम।]]</p><a class="btn" href="#contact">[[Plan Your Wedding|विवाह की योजना बनाएँ]]</a></div>
 </div></section>
 
 <section class="cream"><h2>[[Premium Daily Packages|प्रीमियम दैनिक पैकेज]]</h2>
 <p class="lead">[[Per person, per day.|प्रति व्यक्ति, प्रति दिन।]]</p>
 <div class="grid" id="plans"></div>
-<p class="lead" style="margin-top:24px">[[All prices are indicative and subject to final quotation. INR is calculated at about ₹93 per US$. Flights and visa fees are extra.|सभी मूल्य सांकेतिक हैं, अंतिम कोटेशन के अधीन। रुपये का हिसाब लगभग ₹93 प्रति डॉलर पर है। हवाई टिकट और वीज़ा शुल्क अलग।]]</p></section>
+<p class="lead" style="margin-top:24px">[[All prices are indicative and subject to final quotation. Flights and visa fees are extra.|सभी मूल्य सांकेतिक हैं, अंतिम कोटेशन के अधीन। हवाई टिकट और वीज़ा शुल्क अलग।]]</p></section>
 
 <section id="gallery"><h2>[[A Glimpse of Indian Celebrations|भारतीय उत्सवों की झलक]]</h2>
 <p class="lead">[[Colours, traditions, emotions and unforgettable moments.|रंग, परंपराएँ, भावनाएँ और अविस्मरणीय पल।]]</p>
@@ -181,7 +181,7 @@ const places=[
 $('pl').innerHTML=places.map(([f,e,h,de,dh])=>`<div class="card slot"><img src="photos/${f}.jpg" alt="${e}"><h3>${T(e,h)}</h3>${T(de,dh)}</div>`).join('');
 $('gal').innerHTML=['sindoor','couple','mangalsutra','shilarohan','lawa'].map(n=>`<div class="slot"><img src="photos/${n}.jpg" alt="Bihari wedding"></div>`).join('');
 $('plans').innerHTML=[["Silver","सिल्वर",150,"Welcome, one ceremony, meals, guide","स्वागत, एक रस्म, भोजन, गाइड"],["Gold","गोल्ड",250,"Silver + Haldi, Mehndi, attire help, village visit","सिल्वर + हल्दी, मेहंदी, परिधान सहायता, गाँव भ्रमण"],["Royal","रॉयल",350,"Gold + Baraat, Vivah, hotel, airport pickup","गोल्ड + बारात, विवाह, होटल, एयरपोर्ट पिकअप"],["Premium","प्रीमियम",550,"Royal + premium hotel, private car, heritage tour","रॉयल + प्रीमियम होटल, निजी कार, विरासत भ्रमण"],["Maharaja","महाराजा",1000,"Premium + luxury stay, personal host, custom plan","प्रीमियम + शाही आवास, निजी मेज़बान, विशेष कार्यक्रम"]]
-.map(([e,h,p,de,dh])=>`<div class="card"><h3>${T(e,h)}</h3><div class="price">$${p.toLocaleString('en-US')}</div><div class="price">₹${(p*93).toLocaleString('en-IN')}</div><p>${T(de,dh)}</p><a class="btn" href="#contact">${T('Choose','चुनें')}</a></div>`).join('');
+.map(([e,h,p,de,dh])=>`<div class="card"><h3>${T(e,h)}</h3><div class="price">$${p.toLocaleString('en-US')}</div><p>${T(de,dh)}</p><a class="btn" href="#contact">${T('Choose','चुनें')}</a></div>`).join('');
 // Turn [[English|Hindi]] into both languages
 document.querySelectorAll('#site *').forEach(el=>[...el.childNodes].forEach(n=>{
 if(n.nodeType!=3||!n.textContent.includes('[['))return;
